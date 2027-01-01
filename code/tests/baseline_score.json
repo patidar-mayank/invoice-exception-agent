@@ -1,0 +1,52 @@
+{
+  "cases": 5,
+  "score": 100.0,
+  "per_case": [
+    {
+      "case_id": "UC1-S01",
+      "score": 1.0,
+      "specialists": [
+        "po_match",
+        "policy_agreement_tax",
+        "duplicate_context"
+      ]
+    },
+    {
+      "case_id": "UC1-S02",
+      "score": 1.0,
+      "specialists": [
+        "po_match",
+        "policy_agreement_tax",
+        "duplicate_context"
+      ]
+    },
+    {
+      "case_id": "UC1-S03",
+      "score": 1.0,
+      "specialists": [
+        "po_match",
+        "policy_agreement_tax",
+        "duplicate_context"
+      ]
+    },
+    {
+      "case_id": "UC1-S04",
+      "score": 1.0,
+      "specialists": [
+        "po_match",
+        "policy_agreement_tax",
+        "duplicate_context",
+        "price_agreement"
+      ]
+    },
+    {
+      "case_id": "UC1-S05",
+      "score": 1.0,
+      "specialists": [
+        "po_match",
+        "policy_agreement_tax",
+        "duplicate_context"
+      ]
+    }
+  ]
+}

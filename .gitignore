@@ -1,0 +1,47 @@
+.env
+code/.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+code/out/
+
+# Python environments
+.venv/
+.venv*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE and temporary files
+.idea/
+.vscode/
+.DS_Store
+
+# Python environments
+.venv/
+.venv*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE and temporary files
+.idea/
+.vscode/
+.DS_Store
